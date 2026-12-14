@@ -1,0 +1,63 @@
+Original MCP Control Center code: LICENSE.txt (noncommercial use only;
+commercial use requires a separate written agreement).
+The following notices apply only to the named third-party components.
+
+Bundled MCP Admin Remote (McpAdminRemote.exe beside Control Center)
+Original Admin Remote code is governed by the product LICENSE.txt, not by
+third-party component licenses. Its self-contained .NET 10 / ASP.NET Core
+runtime and Stateless dependencies retain their own licenses and notices,
+embedded inside McpAdminRemote.exe. Read them with `McpAdminRemote.exe licenses`,
+inspect names/lengths/SHA-256 with `McpAdminRemote.exe licenses --list`, or
+explicitly save them with `McpAdminRemote.exe licenses --export <folder>`.
+No separate Admin Remote license files are created automatically.
+
+Optional OpenAI tunnel-client 0.0.18
+https://github.com/openai/tunnel-client
+Separately downloaded optional component, not bundled in CC's default Release.
+Apache-2.0 applies to this component only, not original CC code. Preserve its
+extracted LICENSE, NOTICE and platform-licenses.txt in the private installation.
+
+Stateless 5.20.1
+https://github.com/dotnet-state-machine/stateless
+Unmodified NuGet library. Full license: Apache-2.0.txt, supplied alongside this file.
+NuGet package copyright: Stateless Contributors 2009-2026.
+
+Upstream license notice:
+Copyright 2025 Nicholas Blumhardt
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Cronos 0.13.0
+https://github.com/HangfireIO/Cronos
+
+The MIT License (MIT)
+
+Copyright (c) 2017 Hangfire OÜ
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
